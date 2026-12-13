@@ -361,6 +361,14 @@
    "gold": 198800,
    "silver": 204600,
    "bronze": 218100
+  },
+  {
+   "id": "high-speed-ring",
+   "track": "High Speed Ring",
+   "car": "Pagani Zonda R '09",
+   "gold": 65800,
+   "silver": 67000,
+   "bronze": 71600
   }
  ]
 }
