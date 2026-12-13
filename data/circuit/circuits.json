@@ -433,6 +433,14 @@
    "gold": 117100,
    "silver": 120600,
    "bronze": 129800
+  },
+  {
+   "id": "fuji-international-speedway",
+   "track": "Fuji International Speedway",
+   "car": "Lexus RC F GT500 '16",
+   "gold": 90700,
+   "silver": 92500,
+   "bronze": 98700
   }
  ]
 }
