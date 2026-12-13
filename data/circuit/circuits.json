@@ -313,6 +313,14 @@
    "gold": 115500,
    "silver": 119000,
    "bronze": 128000
+  },
+  {
+   "id": "autopolis-international-racing-course",
+   "track": "Autopolis International Racing Course",
+   "car": "Nissan GT-R NISMO GT500 '16",
+   "gold": 96900,
+   "silver": 98800,
+   "bronze": 105500
   }
  ]
 }
