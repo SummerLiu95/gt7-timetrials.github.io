@@ -377,6 +377,14 @@
    "gold": 73200,
    "silver": 75300,
    "bronze": 80400
+  },
+  {
+   "id": "tsukuba-circuit",
+   "track": "Tsukuba Circuit",
+   "car": "Mitsubishi Lancer Evolution Final Edition Gr.4",
+   "gold": 58200,
+   "silver": 59300,
+   "bronze": 63300
   }
  ]
 }
