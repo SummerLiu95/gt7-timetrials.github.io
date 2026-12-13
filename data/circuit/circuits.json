@@ -329,6 +329,14 @@
    "gold": 95500,
    "silver": 98300,
    "bronze": 105800
+  },
+  {
+   "id": "kyoto-driving-park-miyabi",
+   "track": "Kyoto Driving Park - Miyabi",
+   "car": "Audi TT Cup '16",
+   "gold": 41300,
+   "silver": 42500,
+   "bronze": 45700
   }
  ]
 }
