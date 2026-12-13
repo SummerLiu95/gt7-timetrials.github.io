@@ -15,13 +15,18 @@ Super License tests: keep it simple, and only take on what one person can look a
          them (straight to main, like reference laps).
    - [x] 21 tracks by 5 December 2026, in the US, Canada, Brazil and Europe; 24 by 7 December (Le Mans and two
          Barcelona layouts, recorded with GT7 Recorder); more as the owner records them.
+   - [x] **Complete on 13 December 2026: 56 tracks**, every Circuit Experience except the oval, which the owner
+         left out as unnecessary. Still to do on beta: drop "More tracks are added over time" from the tab's intro.
    - [x] **Simpler Time trials and Past trials** (live 8 December, #97): no "Gold target at the finish" box, no
          count of top-rated drivers who have set a time, no projected final entrants; no prediction scorecard on Past
          trials, whose tab now comes after Circuit Experience. Kept, by the owner's choice: the medal table with Safe
          target, the gold-over-time chart, and the past trials list as it was. The predictions still run (At finish).
-   - [ ] **Next: update the Google Play listing** (the English draft of 5 December gives daily races and Circuit
-        Experience more weight; it still reads like the first public listing), with its six translations, the site's
-        subtitle and description, and the About page.
+   - [x] **100 installs on Google Play** (10 December 2026), mostly from Play search; about 3 a day again after a
+         slower week, and daily users averaging 4.2 over 28 days, with regular days of 5 to 9 (people come back).
+   - [ ] **Next: update the Google Play listing.** The English short and full description were agreed on 12 December
+         and the six translations written (`docs/play-listing.md`), for the owner to paste into Play Console. Still
+         to do: two new screenshots (Circuit Experience, and a result with the biggest-gain headline), then the
+         site's subtitle and description, and the About page (through beta).
 
 1. **Daily races** (live since 3 November 2026): each week's three races (A, B, C) with a reference lap each, to
    record or upload against; free car choice races are flagged, so a different car gets no warning.

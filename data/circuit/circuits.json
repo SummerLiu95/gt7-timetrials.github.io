@@ -273,6 +273,182 @@
    "gold": 487800,
    "silver": 502000,
    "bronze": 535100
+  },
+  {
+   "id": "deep-forest-raceway",
+   "track": "Deep Forest Raceway",
+   "car": "Audi R8 LMS Evo '19",
+   "gold": 86500,
+   "silver": 88200,
+   "bronze": 94500
+  },
+  {
+   "id": "autodromo-nazionale-monza",
+   "track": "Autodromo Nazionale Monza",
+   "car": "Ferrari 458 Italia GT3 '13",
+   "gold": 107500,
+   "silver": 109500,
+   "bronze": 117000
+  },
+  {
+   "id": "dragon-trail-seaside",
+   "track": "Dragon Trail - Seaside",
+   "car": "Jaguar F-type Gr.3",
+   "gold": 100800,
+   "silver": 102800,
+   "bronze": 109800
+  },
+  {
+   "id": "dragon-trail-gardens",
+   "track": "Dragon Trail - Gardens",
+   "car": "Peugeot RCZ Gr.4",
+   "gold": 102800,
+   "silver": 104800,
+   "bronze": 112500
+  },
+  {
+   "id": "yas-marina-circuit",
+   "track": "Yas Marina Circuit",
+   "car": "Ferrari 296 GT3 '23",
+   "gold": 115500,
+   "silver": 119000,
+   "bronze": 128000
+  },
+  {
+   "id": "autopolis-international-racing-course",
+   "track": "Autopolis International Racing Course",
+   "car": "Nissan GT-R NISMO GT500 '16",
+   "gold": 96900,
+   "silver": 98800,
+   "bronze": 105500
+  },
+  {
+   "id": "kyoto-driving-park-yamagiwa",
+   "track": "Kyoto Driving Park - Yamagiwa",
+   "car": "Mitsubishi Lancer Evolution Final Edition Gr.3",
+   "gold": 95500,
+   "silver": 98300,
+   "bronze": 105800
+  },
+  {
+   "id": "kyoto-driving-park-miyabi",
+   "track": "Kyoto Driving Park - Miyabi",
+   "car": "Audi TT Cup '16",
+   "gold": 41300,
+   "silver": 42500,
+   "bronze": 45700
+  },
+  {
+   "id": "bb-raceway",
+   "track": "BB Raceway",
+   "car": "Mazda Atenza Gr.4",
+   "gold": 31700,
+   "silver": 32600,
+   "bronze": 35100
+  },
+  {
+   "id": "suzuka-circuit",
+   "track": "Suzuka Circuit",
+   "car": "Honda NSX CONCEPT-GT '16",
+   "gold": 110000,
+   "silver": 111000,
+   "bronze": 118500
+  },
+  {
+   "id": "autumn-ring-gp",
+   "track": "Autumn Ring - GP",
+   "car": "MAZDA RX-VISION GT3 EVO '26",
+   "gold": 198800,
+   "silver": 204600,
+   "bronze": 218100
+  },
+  {
+   "id": "high-speed-ring",
+   "track": "High Speed Ring",
+   "car": "Pagani Zonda R '09",
+   "gold": 65800,
+   "silver": 67000,
+   "bronze": 71600
+  },
+  {
+   "id": "sugo-international-racing-course",
+   "track": "SUGO International Racing Course",
+   "car": "Nissan GT-R NISMO GT500 '16",
+   "gold": 73200,
+   "silver": 75300,
+   "bronze": 80400
+  },
+  {
+   "id": "tsukuba-circuit",
+   "track": "Tsukuba Circuit",
+   "car": "Mitsubishi Lancer Evolution Final Edition Gr.4",
+   "gold": 58200,
+   "silver": 59300,
+   "bronze": 63300
+  },
+  {
+   "id": "tokyo-expressway-central-clockwise",
+   "track": "Tokyo Expressway - Central Clockwise",
+   "car": "Subaru WRX Gr.3",
+   "gold": 74300,
+   "silver": 76500,
+   "bronze": 82300
+  },
+  {
+   "id": "tokyo-expressway-east-clockwise",
+   "track": "Tokyo Expressway - East Clockwise",
+   "car": "BMW Z4 GT3 '11",
+   "gold": 121600,
+   "silver": 125200,
+   "bronze": 133600
+  },
+  {
+   "id": "tokyo-expressway-south-clockwise",
+   "track": "Tokyo Expressway - South Clockwise",
+   "car": "Toyota GR Supra Racing Concept '18",
+   "gold": 92600,
+   "silver": 95400,
+   "bronze": 102600
+  },
+  {
+   "id": "tokyo-expressway-central-counterclockwise",
+   "track": "Tokyo Expressway - Central Counterclockwise",
+   "car": "Subaru WRX Gr.3",
+   "gold": 74800,
+   "silver": 77000,
+   "bronze": 83000
+  },
+  {
+   "id": "tokyo-expressway-east-counterclockwise",
+   "track": "Tokyo Expressway - East Counterclockwise",
+   "car": "BMW Z4 GT3 '11",
+   "gold": 120700,
+   "silver": 124300,
+   "bronze": 133700
+  },
+  {
+   "id": "tokyo-expressway-south-counterclockwise",
+   "track": "Tokyo Expressway - South Counterclockwise",
+   "car": "Toyota GR Supra Racing Concept '18",
+   "gold": 117100,
+   "silver": 120600,
+   "bronze": 129800
+  },
+  {
+   "id": "fuji-international-speedway",
+   "track": "Fuji International Speedway",
+   "car": "Lexus RC F GT500 '16",
+   "gold": 90700,
+   "silver": 92500,
+   "bronze": 98700
+  },
+  {
+   "id": "mount-panorama-motor-racing-circuit",
+   "track": "Mount Panorama Motor Racing Circuit",
+   "car": "McLaren 650S GT3 '15",
+   "gold": 125500,
+   "silver": 129200,
+   "bronze": 139000
   }
  ]
 }

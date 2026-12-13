@@ -94,5 +94,41 @@
   "gold_slow_ms": 65318,
   "top100_spread_pct": 0.629,
   "wr_ms": 63416
+ },
+ {
+  "date": "2026-12-11",
+  "day": 7.6,
+  "entrants": 106559,
+  "final_wr_ms": 63400,
+  "gold_fast_ms": 65189,
+  "gold_ms": 65302,
+  "gold_now_ms": 65318,
+  "gold_slow_ms": 65318,
+  "top100_spread_pct": 0.62,
+  "wr_ms": 63416
+ },
+ {
+  "date": "2026-12-12",
+  "day": 9.2,
+  "entrants": 121675,
+  "final_wr_ms": 63394,
+  "gold_fast_ms": 65211,
+  "gold_ms": 65295,
+  "gold_now_ms": 65318,
+  "gold_slow_ms": 65318,
+  "top100_spread_pct": 0.607,
+  "wr_ms": 63416
+ },
+ {
+  "date": "2026-12-13",
+  "day": 9.6,
+  "entrants": 127465,
+  "final_wr_ms": 63395,
+  "gold_fast_ms": 65212,
+  "gold_ms": 65296,
+  "gold_now_ms": 65318,
+  "gold_slow_ms": 65318,
+  "top100_spread_pct": 0.598,
+  "wr_ms": 63416
  }
 ]
