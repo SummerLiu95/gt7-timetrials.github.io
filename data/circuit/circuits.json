@@ -337,6 +337,14 @@
    "gold": 41300,
    "silver": 42500,
    "bronze": 45700
+  },
+  {
+   "id": "bb-raceway",
+   "track": "BB Raceway",
+   "car": "Mazda Atenza Gr.4",
+   "gold": 31700,
+   "silver": 32600,
+   "bronze": 35100
   }
  ]
 }
