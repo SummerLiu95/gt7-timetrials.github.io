@@ -353,6 +353,14 @@
    "gold": 110000,
    "silver": 111000,
    "bronze": 118500
+  },
+  {
+   "id": "autumn-ring-gp",
+   "track": "Autumn Ring - GP",
+   "car": "MAZDA RX-VISION GT3 EVO '26",
+   "gold": 198800,
+   "silver": 204600,
+   "bronze": 218100
   }
  ]
 }
