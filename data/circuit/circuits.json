@@ -305,6 +305,14 @@
    "gold": 102800,
    "silver": 104800,
    "bronze": 112500
+  },
+  {
+   "id": "yas-marina-circuit",
+   "track": "Yas Marina Circuit",
+   "car": "Ferrari 296 GT3 '23",
+   "gold": 115500,
+   "silver": 119000,
+   "bronze": 128000
   }
  ]
 }
