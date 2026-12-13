@@ -15,6 +15,8 @@ Super License tests: keep it simple, and only take on what one person can look a
          them (straight to main, like reference laps).
    - [x] 21 tracks by 5 December 2026, in the US, Canada, Brazil and Europe; 24 by 7 December (Le Mans and two
          Barcelona layouts, recorded with GT7 Recorder); more as the owner records them.
+   - [x] **Complete on 13 December 2026: 56 tracks**, every Circuit Experience except the oval, which the owner
+         left out as unnecessary. Still to do on beta: drop "More tracks are added over time" from the tab's intro.
    - [x] **Simpler Time trials and Past trials** (live 8 December, #97): no "Gold target at the finish" box, no
          count of top-rated drivers who have set a time, no projected final entrants; no prediction scorecard on Past
          trials, whose tab now comes after Circuit Experience. Kept, by the owner's choice: the medal table with Safe
