@@ -297,6 +297,14 @@
    "gold": 100800,
    "silver": 102800,
    "bronze": 109800
+  },
+  {
+   "id": "dragon-trail-gardens",
+   "track": "Dragon Trail - Gardens",
+   "car": "Peugeot RCZ Gr.4",
+   "gold": 102800,
+   "silver": 104800,
+   "bronze": 112500
   }
  ]
 }
