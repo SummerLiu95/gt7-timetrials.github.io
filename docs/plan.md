@@ -23,10 +23,11 @@ Super License tests: keep it simple, and only take on what one person can look a
          target, the gold-over-time chart, and the past trials list as it was. The predictions still run (At finish).
    - [x] **100 installs on Google Play** (10 December 2026), mostly from Play search; about 3 a day again after a
          slower week, and daily users averaging 4.2 over 28 days, with regular days of 5 to 9 (people come back).
-   - [ ] **Next: update the Google Play listing.** The English short and full description were agreed on 12 December
-         and the six translations written (`docs/play-listing.md`), for the owner to paste into Play Console. Still
-         to do: two new screenshots (Circuit Experience, and a result with the biggest-gain headline), then the
-         site's subtitle and description, and the About page (through beta).
+   - [x] **The Google Play listing updated** (13 December 2026, accepted by Google): the new English short and full
+         description and the six translations (`docs/play-listing.md`); the site's subtitle and the Circuit Experience
+         tab to match (#100).
+   - [ ] Screenshots: the Circuit Experience tab in place of Audio cues (8), and a result with the biggest-gain
+         headline in place of the old Fuji result (4), from a few of the owner's own Circuit Experience laps.
 
 1. **Daily races** (live since 3 November 2026): each week's three races (A, B, C) with a reference lap each, to
    record or upload against; free car choice races are flagged, so a different car gets no warning.
