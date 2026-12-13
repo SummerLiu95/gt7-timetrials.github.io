@@ -369,6 +369,14 @@
    "gold": 65800,
    "silver": 67000,
    "bronze": 71600
+  },
+  {
+   "id": "sugo-international-racing-course",
+   "track": "SUGO International Racing Course",
+   "car": "Nissan GT-R NISMO GT500 '16",
+   "gold": 73200,
+   "silver": 75300,
+   "bronze": 80400
   }
  ]
 }
