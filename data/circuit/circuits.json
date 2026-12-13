@@ -425,6 +425,14 @@
    "gold": 120700,
    "silver": 124300,
    "bronze": 133700
+  },
+  {
+   "id": "tokyo-expressway-south-counterclockwise",
+   "track": "Tokyo Expressway - South Counterclockwise",
+   "car": "Toyota GR Supra Racing Concept '18",
+   "gold": 117100,
+   "silver": 120600,
+   "bronze": 129800
   }
  ]
 }
