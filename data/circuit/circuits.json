@@ -345,6 +345,14 @@
    "gold": 31700,
    "silver": 32600,
    "bronze": 35100
+  },
+  {
+   "id": "suzuka-circuit",
+   "track": "Suzuka Circuit",
+   "car": "Honda NSX CONCEPT-GT '16",
+   "gold": 110000,
+   "silver": 111000,
+   "bronze": 118500
   }
  ]
 }
