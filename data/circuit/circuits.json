@@ -441,6 +441,14 @@
    "gold": 90700,
    "silver": 92500,
    "bronze": 98700
+  },
+  {
+   "id": "mount-panorama-motor-racing-circuit",
+   "track": "Mount Panorama Motor Racing Circuit",
+   "car": "McLaren 650S GT3 '15",
+   "gold": 125500,
+   "silver": 129200,
+   "bronze": 139000
   }
  ]
 }
