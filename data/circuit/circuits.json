@@ -393,6 +393,14 @@
    "gold": 74300,
    "silver": 76500,
    "bronze": 82300
+  },
+  {
+   "id": "tokyo-expressway-east-clockwise",
+   "track": "Tokyo Expressway - East Clockwise",
+   "car": "BMW Z4 GT3 '11",
+   "gold": 121600,
+   "silver": 125200,
+   "bronze": 133600
   }
  ]
 }
