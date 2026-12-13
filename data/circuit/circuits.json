@@ -409,6 +409,14 @@
    "gold": 92600,
    "silver": 95400,
    "bronze": 102600
+  },
+  {
+   "id": "tokyo-expressway-central-counterclockwise",
+   "track": "Tokyo Expressway - Central Counterclockwise",
+   "car": "Subaru WRX Gr.3",
+   "gold": 74800,
+   "silver": 77000,
+   "bronze": 83000
   }
  ]
 }
