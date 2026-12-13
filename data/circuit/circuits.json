@@ -321,6 +321,14 @@
    "gold": 96900,
    "silver": 98800,
    "bronze": 105500
+  },
+  {
+   "id": "kyoto-driving-park-yamagiwa",
+   "track": "Kyoto Driving Park - Yamagiwa",
+   "car": "Mitsubishi Lancer Evolution Final Edition Gr.3",
+   "gold": 95500,
+   "silver": 98300,
+   "bronze": 105800
   }
  ]
 }
