@@ -3,23 +3,23 @@
   "races": [
     {
       "id": "A",
-      "track": "Daytona Road Course",
-      "car": "MAZDA SPIRIT RACING ROADSTER 12R '25",
-      "driver": "holl01"
+      "track": "Autumn Ring",
+      "car": "BMW M5 '05",
+      "driver": "AT__1826"
     },
     {
       "id": "B",
-      "track": "Autodrome Lago Maggiore - Full Course Reverse",
-      "car": "Gr.4 cars",
+      "track": "Brands Hatch Grand Prix Circuit",
+      "car": "Gr.3 cars",
       "free_choice": true,
-      "driver": "L. Pobric"
+      "driver": "スピーディー | K. Ishino"
     },
     {
       "id": "C",
-      "track": "Yas Marina Circuit",
-      "car": "Gr.3 cars",
+      "track": "Circuit de Barcelona-Catalunya GP Layout No Chicane",
+      "car": "Gr.4 cars",
       "free_choice": true,
-      "driver": "Monkis"
+      "driver": "Kelly Vedovelli"
     }
   ]
 }
