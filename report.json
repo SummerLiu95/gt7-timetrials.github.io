@@ -1,53 +1,14 @@
 {
- "generated_at": "2026-12-16T21:37:50.958809+00:00",
- "history_events": 210,
- "snapshot_events": 8,
+ "generated_at": "2026-12-17T11:04:40.455221+00:00",
+ "history_events": 211,
+ "snapshot_events": 9,
  "historical_entrants": {
-  "median": 161980,
-  "p10": 125385,
-  "p90": 195897,
-  "events": 210
+  "median": 162118,
+  "p10": 125538,
+  "p90": 195875,
+  "events": 211
  },
  "events": [
-  {
-   "event_id": 15457,
-   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15457/",
-   "track": "Tsukuba Circuit",
-   "category": "circuit",
-   "car": "Mitsubishi Lancer Evolution VIII MR GSR '04",
-   "starts": "2026-12-03T18:00:00+11:00",
-   "ends": "2026-12-17T17:59:59+11:00",
-   "days_elapsed": 13.6,
-   "days_left": 0.4,
-   "entrants": 160074,
-   "entrants_projection": {
-    "projected": 161731,
-    "low": 161562,
-    "high": 162059,
-    "events": 8
-   },
-   "wr_ms": 63323,
-   "wr_holder": "L-Shooter_RB26",
-   "gold_now_ms": 65222,
-   "top100_spread_pct": 0.711,
-   "strong_drivers_posted": [
-    "AT__1826",
-    "L-Shooter_RB26",
-    "MetalGear9493",
-    "SZ_yuhki02"
-   ],
-   "strong_drivers_total": 25,
-   "regular_event": true,
-   "predicted": {
-    "final_wr_ms": 63309,
-    "gold_ms": 65208,
-    "gold_fast_ms": 65153,
-    "gold_slow_ms": 65222,
-    "final_wr_fast_ms": 63256,
-    "final_wr_slow_ms": 63323,
-    "method": "history: time elapsed + top drivers + top-100 spread"
-   }
-  },
   {
    "event_id": 15482,
    "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15482/",
@@ -56,19 +17,19 @@
    "car": "HRC Prelude Gr.3",
    "starts": "2026-12-11T18:00:00+11:00",
    "ends": "2026-12-28T01:59:59+11:00",
-   "days_elapsed": 5.6,
-   "days_left": 10.7,
-   "entrants": 94662,
+   "days_elapsed": 6.2,
+   "days_left": 10.2,
+   "entrants": 97932,
    "entrants_projection": {
-    "projected": 157368,
-    "low": 148838,
-    "high": 167999,
-    "events": 7
+    "projected": 153596,
+    "low": 142133,
+    "high": 165763,
+    "events": 8
    },
    "wr_ms": 90751,
    "wr_holder": "ZETA_Suzuki",
    "gold_now_ms": 93473,
-   "top100_spread_pct": 0.486,
+   "top100_spread_pct": 0.482,
    "strong_drivers_posted": [
     "DoodleAM",
     "Falcon_Josete",
@@ -99,19 +60,19 @@
    "car": "Porsche 911 GT3 RS (992) '22",
    "starts": "2026-12-16T08:00:00+11:00",
    "ends": "2026-12-31T07:59:59+11:00",
-   "days_elapsed": 1.0,
-   "days_left": 14.0,
-   "entrants": 12821,
+   "days_elapsed": 1.6,
+   "days_left": 13.4,
+   "entrants": 17524,
    "entrants_projection": {
-    "projected": 67651,
-    "low": 63433,
-    "high": 73171,
-    "events": 6
+    "projected": 53998,
+    "low": 49337,
+    "high": 60943,
+    "events": 7
    },
-   "wr_ms": 410071,
+   "wr_ms": 409339,
    "wr_holder": "Vitality_ASK78",
-   "gold_now_ms": 422373,
-   "top100_spread_pct": 2.398,
+   "gold_now_ms": 421619,
+   "top100_spread_pct": 2.403,
    "strong_drivers_posted": [
     "Akagi_1942mi",
     "MetalGear9493",
@@ -120,12 +81,12 @@
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
-    "final_wr_ms": 408136,
-    "gold_ms": 420380,
-    "gold_fast_ms": 419487,
-    "gold_slow_ms": 421281,
-    "final_wr_fast_ms": 407269,
-    "final_wr_slow_ms": 409011,
+    "final_wr_ms": 407458,
+    "gold_ms": 419681,
+    "gold_fast_ms": 418858,
+    "gold_slow_ms": 420515,
+    "final_wr_fast_ms": 406659,
+    "final_wr_slow_ms": 408267,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -137,19 +98,19 @@
    "car": "BMW 2002 Turbo '74",
    "starts": "2026-12-10T18:00:00+11:00",
    "ends": "2026-12-24T17:59:59+11:00",
-   "days_elapsed": 6.6,
-   "days_left": 7.4,
-   "entrants": 121844,
+   "days_elapsed": 7.2,
+   "days_left": 6.8,
+   "entrants": 125235,
    "entrants_projection": {
-    "projected": 176705,
-    "low": 165248,
-    "high": 187345,
-    "events": 7
+    "projected": 171470,
+    "low": 160683,
+    "high": 183361,
+    "events": 8
    },
    "wr_ms": 45320,
    "wr_holder": "AT__1826",
    "gold_now_ms": 46679,
-   "top100_spread_pct": 0.803,
+   "top100_spread_pct": 0.783,
    "strong_drivers_posted": [
     "AT__1826",
     "DoodleAM",
@@ -160,10 +121,46 @@
    "predicted": {
     "final_wr_ms": 45296,
     "gold_ms": 46654,
-    "gold_fast_ms": 46581,
+    "gold_fast_ms": 46575,
     "gold_slow_ms": 46679,
-    "final_wr_fast_ms": 45225,
+    "final_wr_fast_ms": 45219,
     "final_wr_slow_ms": 45320,
+    "method": "history: time elapsed + top drivers + top-100 spread"
+   }
+  },
+  {
+   "event_id": 15518,
+   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15518/",
+   "track": "Autodrome Lago Maggiore - Full Course",
+   "category": "original",
+   "car": "Nissan GT-R GT500 '99",
+   "starts": "2026-12-17T18:00:00+11:00",
+   "ends": "2026-12-31T17:59:59+11:00",
+   "days_elapsed": 0.2,
+   "days_left": 13.8,
+   "entrants": 7701,
+   "entrants_projection": {
+    "projected": 42124,
+    "low": 38291,
+    "high": 47785,
+    "events": 7
+   },
+   "wr_ms": 117952,
+   "wr_holder": "YT_Calster25",
+   "gold_now_ms": 121490,
+   "top100_spread_pct": 1.59,
+   "strong_drivers_posted": [
+    "MetalGear9493"
+   ],
+   "strong_drivers_total": 25,
+   "regular_event": true,
+   "predicted": {
+    "final_wr_ms": 117485,
+    "gold_ms": 121009,
+    "gold_fast_ms": 120754,
+    "gold_slow_ms": 121269,
+    "final_wr_fast_ms": 117237,
+    "final_wr_slow_ms": 117737,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
