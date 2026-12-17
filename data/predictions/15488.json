@@ -22,5 +22,17 @@
   "gold_slow_ms": 420515,
   "top100_spread_pct": 2.403,
   "wr_ms": 409339
+ },
+ {
+  "date": "2026-12-18",
+  "day": 2.0,
+  "entrants": 25091,
+  "final_wr_ms": 407666,
+  "gold_fast_ms": 419073,
+  "gold_ms": 419895,
+  "gold_now_ms": 421619,
+  "gold_slow_ms": 420730,
+  "top100_spread_pct": 2.215,
+  "wr_ms": 409339
  }
 ]
