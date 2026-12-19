@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:37:47.299260+00:00",
+ "generated_at": "2026-12-19T21:37:37.719355+00:00",
  "history_events": 211,
  "snapshot_events": 9,
  "historical_entrants": {
@@ -17,19 +17,19 @@
    "car": "HRC Prelude Gr.3",
    "starts": "2026-12-11T18:00:00+11:00",
    "ends": "2026-12-28T01:59:59+11:00",
-   "days_elapsed": 7.6,
-   "days_left": 8.7,
-   "entrants": 110152,
+   "days_elapsed": 8.6,
+   "days_left": 7.7,
+   "entrants": 117661,
    "entrants_projection": {
-    "projected": 161462,
-    "low": 150213,
-    "high": 174484,
+    "projected": 161100,
+    "low": 150965,
+    "high": 172271,
     "events": 8
    },
    "wr_ms": 90751,
    "wr_holder": "ZETA_Suzuki",
    "gold_now_ms": 93473,
-   "top100_spread_pct": 0.463,
+   "top100_spread_pct": 0.454,
    "strong_drivers_posted": [
     "DoodleAM",
     "Falcon_Josete",
@@ -38,16 +38,17 @@
     "SFE_Damian",
     "VSR_Symin",
     "Vitality_Kaj",
-    "furunomaru"
+    "furunomaru",
+    "pirata666pirata"
    ],
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
     "final_wr_ms": 90751,
     "gold_ms": 93473,
-    "gold_fast_ms": 93328,
+    "gold_fast_ms": 93313,
     "gold_slow_ms": 93473,
-    "final_wr_fast_ms": 90610,
+    "final_wr_fast_ms": 90596,
     "final_wr_slow_ms": 90751,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
@@ -60,19 +61,19 @@
    "car": "Porsche 911 GT3 RS (992) '22",
    "starts": "2026-12-16T08:00:00+11:00",
    "ends": "2026-12-31T07:59:59+11:00",
-   "days_elapsed": 3.0,
-   "days_left": 12.0,
-   "entrants": 33576,
+   "days_elapsed": 4.0,
+   "days_left": 11.0,
+   "entrants": 42409,
    "entrants_projection": {
-    "projected": 74432,
-    "low": 70520,
-    "high": 82613,
+    "projected": 79186,
+    "low": 74187,
+    "high": 86363,
     "events": 8
    },
    "wr_ms": 409339,
    "wr_holder": "Vitality_ASK78",
    "gold_now_ms": 421619,
-   "top100_spread_pct": 2.082,
+   "top100_spread_pct": 1.91,
    "strong_drivers_posted": [
     "Akagi_1942mi",
     "MetalGear9493",
@@ -81,12 +82,12 @@
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
-    "final_wr_ms": 407679,
-    "gold_ms": 419909,
-    "gold_fast_ms": 419119,
-    "gold_slow_ms": 420692,
-    "final_wr_fast_ms": 406912,
-    "final_wr_slow_ms": 408439,
+    "final_wr_ms": 408005,
+    "gold_ms": 420245,
+    "gold_fast_ms": 419435,
+    "gold_slow_ms": 421020,
+    "final_wr_fast_ms": 407219,
+    "final_wr_slow_ms": 408758,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -98,32 +99,33 @@
    "car": "BMW 2002 Turbo '74",
    "starts": "2026-12-10T18:00:00+11:00",
    "ends": "2026-12-24T17:59:59+11:00",
-   "days_elapsed": 8.6,
-   "days_left": 5.4,
-   "entrants": 138216,
+   "days_elapsed": 9.6,
+   "days_left": 4.4,
+   "entrants": 147170,
    "entrants_projection": {
-    "projected": 178789,
-    "low": 169141,
-    "high": 189236,
-    "events": 8
+    "projected": 177040,
+    "low": 171699,
+    "high": 185920,
+    "events": 9
    },
    "wr_ms": 45320,
    "wr_holder": "AT__1826",
    "gold_now_ms": 46679,
-   "top100_spread_pct": 0.759,
+   "top100_spread_pct": 0.73,
    "strong_drivers_posted": [
     "AT__1826",
     "DoodleAM",
-    "MetalGear9493"
+    "MetalGear9493",
+    "pirata666pirata"
    ],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 45298,
-    "gold_ms": 46656,
-    "gold_fast_ms": 46589,
+    "final_wr_ms": 45305,
+    "gold_ms": 46664,
+    "gold_fast_ms": 46604,
     "gold_slow_ms": 46679,
-    "final_wr_fast_ms": 45233,
+    "final_wr_fast_ms": 45247,
     "final_wr_slow_ms": 45320,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
@@ -136,31 +138,32 @@
    "car": "Nissan GT-R GT500 '99",
    "starts": "2026-12-17T18:00:00+11:00",
    "ends": "2026-12-31T17:59:59+11:00",
-   "days_elapsed": 1.6,
-   "days_left": 12.4,
-   "entrants": 54407,
+   "days_elapsed": 2.6,
+   "days_left": 11.4,
+   "entrants": 73004,
    "entrants_projection": {
-    "projected": 167648,
-    "low": 153177,
-    "high": 189210,
-    "events": 7
+    "projected": 161837,
+    "low": 153332,
+    "high": 179625,
+    "events": 8
    },
-   "wr_ms": 117952,
-   "wr_holder": "YT_Calster25",
-   "gold_now_ms": 121490,
-   "top100_spread_pct": 0.887,
+   "wr_ms": 117925,
+   "wr_holder": "SFE_Somi",
+   "gold_now_ms": 121462,
+   "top100_spread_pct": 0.813,
    "strong_drivers_posted": [
-    "MetalGear9493"
+    "MetalGear9493",
+    "pirata666pirata"
    ],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 117772,
-    "gold_ms": 121305,
-    "gold_fast_ms": 121066,
-    "gold_slow_ms": 121490,
-    "final_wr_fast_ms": 117540,
-    "final_wr_slow_ms": 117952,
+    "final_wr_ms": 117807,
+    "gold_ms": 121341,
+    "gold_fast_ms": 121111,
+    "gold_slow_ms": 121462,
+    "final_wr_fast_ms": 117584,
+    "final_wr_slow_ms": 117925,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
