@@ -495,6 +495,51 @@
       "added": "2026-12-03",
       "was": "data/reference_laps/telemetry_20261203_220641.csv",
       "note": "The world record when recorded. The event ended on 17 December with L-Shooter_RB26's 1:03.323 as the final record."
+    },
+    {
+      "file": "daily/2026-12-14_A_autumn-ring_AT__1826_1-23.953.csv",
+      "kind": "daily race",
+      "race": "A",
+      "track": "Autumn Ring",
+      "car": "BMW M5 '05",
+      "driver": "AT__1826",
+      "lap_ms": 83953,
+      "lap": "1:23.953",
+      "event_start": "2026-12-14",
+      "event_end": "2026-12-21",
+      "added": "2026-12-14",
+      "was": "data/daily/laps/A.csv",
+      "note": "Week of 14 December, race A (BMW M5 '05). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "daily/2026-12-14_B_brands-hatch-gp_K-Ishino_1-24.326.csv",
+      "kind": "daily race",
+      "race": "B",
+      "track": "Brands Hatch Grand Prix Circuit",
+      "car": "Subaru BRZ GT300 '21",
+      "driver": "スピーディー | K. Ishino",
+      "lap_ms": 84326,
+      "lap": "1:24.326",
+      "event_start": "2026-12-14",
+      "event_end": "2026-12-21",
+      "added": "2026-12-14",
+      "was": "data/daily/laps/B.csv",
+      "note": "Week of 14 December, race B (Gr.3 cars, free choice). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "daily/2026-12-14_C_barcelona-no-chicane_Kelly-Vedovelli_1-45.690.csv",
+      "kind": "daily race",
+      "race": "C",
+      "track": "Circuit de Barcelona-Catalunya GP Layout No Chicane",
+      "car": "Lamborghini Huracán Gr.4",
+      "driver": "Kelly Vedovelli",
+      "lap_ms": 105690,
+      "lap": "1:45.690",
+      "event_start": "2026-12-14",
+      "event_end": "2026-12-21",
+      "added": "2026-12-14",
+      "was": "data/daily/laps/C.csv",
+      "note": "Week of 14 December, race C (Gr.4 cars, free choice). Recorded on the home laptop over Remote Control."
     }
   ]
 }

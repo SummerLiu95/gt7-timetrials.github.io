@@ -3,23 +3,23 @@
   "races": [
     {
       "id": "A",
-      "track": "Autumn Ring",
-      "car": "BMW M5 '05",
-      "driver": "AT__1826"
+      "track": "SUGO International Racing Course",
+      "car": "Toyota Prius Z Plug-in Hybrid '23",
+      "driver": "holl01"
     },
     {
       "id": "B",
-      "track": "Brands Hatch Grand Prix Circuit",
-      "car": "Gr.3 cars",
+      "track": "Red Bull Ring",
+      "car": "Gr.4 cars",
       "free_choice": true,
-      "driver": "スピーディー | K. Ishino"
+      "driver": "mmzzss"
     },
     {
       "id": "C",
-      "track": "Circuit de Barcelona-Catalunya GP Layout No Chicane",
-      "car": "Gr.4 cars",
+      "track": "Autumn Ring - West",
+      "car": "Gr.3 cars",
       "free_choice": true,
-      "driver": "Kelly Vedovelli"
+      "driver": "A. Lee"
     }
   ]
 }
