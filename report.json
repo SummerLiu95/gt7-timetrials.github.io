@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T21:37:36.791128+00:00",
- "history_events": 211,
- "snapshot_events": 9,
+ "generated_at": "2026-12-24T15:25:22.482561+00:00",
+ "history_events": 212,
+ "snapshot_events": 10,
  "historical_entrants": {
-  "median": 162118,
-  "p10": 125538,
-  "p90": 195875,
-  "events": 211
+  "median": 162272,
+  "p10": 125830,
+  "p90": 195613,
+  "events": 212
  },
  "events": [
   {
@@ -17,23 +17,24 @@
    "car": "HRC Prelude Gr.3",
    "starts": "2026-12-11T18:00:00+11:00",
    "ends": "2026-12-28T01:59:59+11:00",
-   "days_elapsed": 12.6,
-   "days_left": 3.7,
-   "entrants": 139187,
+   "days_elapsed": 13.4,
+   "days_left": 3.0,
+   "entrants": 143950,
    "entrants_projection": {
-    "projected": 158072,
-    "low": 154897,
-    "high": 162827,
-    "events": 9
+    "projected": 156696,
+    "low": 155234,
+    "high": 159640,
+    "events": 10
    },
-   "wr_ms": 90751,
-   "wr_holder": "ZETA_Suzuki",
-   "gold_now_ms": 93473,
+   "wr_ms": 90744,
+   "wr_holder": "IOF_RACING17",
+   "gold_now_ms": 93466,
    "top100_spread_pct": 0.426,
    "strong_drivers_posted": [
     "DoodleAM",
     "Falcon_Josete",
     "HeAvN_-",
+    "Jackbalding25",
     "NRG_Simon74",
     "SFE_Damian",
     "VSR_Symin",
@@ -44,12 +45,12 @@
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
-    "final_wr_ms": 90751,
-    "gold_ms": 93473,
-    "gold_fast_ms": 93357,
-    "gold_slow_ms": 93473,
-    "final_wr_fast_ms": 90638,
-    "final_wr_slow_ms": 90751,
+    "final_wr_ms": 90744,
+    "gold_ms": 93466,
+    "gold_fast_ms": 93379,
+    "gold_slow_ms": 93466,
+    "final_wr_fast_ms": 90660,
+    "final_wr_slow_ms": 90744,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -61,19 +62,19 @@
    "car": "Porsche 911 GT3 RS (992) '22",
    "starts": "2026-12-16T08:00:00+11:00",
    "ends": "2026-12-31T07:59:59+11:00",
-   "days_elapsed": 8.0,
-   "days_left": 7.0,
-   "entrants": 63233,
+   "days_elapsed": 8.8,
+   "days_left": 6.2,
+   "entrants": 66683,
    "entrants_projection": {
-    "projected": 86578,
-    "low": 81131,
-    "high": 92582,
-    "events": 8
+    "projected": 85053,
+    "low": 81902,
+    "high": 91046,
+    "events": 9
    },
    "wr_ms": 409339,
    "wr_holder": "Vitality_ASK78",
    "gold_now_ms": 421619,
-   "top100_spread_pct": 1.743,
+   "top100_spread_pct": 1.697,
    "strong_drivers_posted": [
     "Akagi_1942mi",
     "MetalGear9493",
@@ -82,51 +83,12 @@
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
-    "final_wr_ms": 408491,
-    "gold_ms": 420745,
-    "gold_fast_ms": 420028,
-    "gold_slow_ms": 421299,
-    "final_wr_fast_ms": 407795,
-    "final_wr_slow_ms": 409029,
-    "method": "history: time elapsed + top drivers + top-100 spread"
-   }
-  },
-  {
-   "event_id": 15493,
-   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15493/",
-   "track": "Autumn Ring - Mini",
-   "category": "unknown",
-   "car": "BMW 2002 Turbo '74",
-   "starts": "2026-12-10T18:00:00+11:00",
-   "ends": "2026-12-24T17:59:59+11:00",
-   "days_elapsed": 13.6,
-   "days_left": 0.4,
-   "entrants": 173779,
-   "entrants_projection": {
-    "projected": 175606,
-    "low": 175418,
-    "high": 176026,
-    "events": 9
-   },
-   "wr_ms": 45288,
-   "wr_holder": "gyalog_kakukk123",
-   "gold_now_ms": 46646,
-   "top100_spread_pct": 0.751,
-   "strong_drivers_posted": [
-    "AT__1826",
-    "DoodleAM",
-    "MetalGear9493",
-    "pirata666pirata"
-   ],
-   "strong_drivers_total": 25,
-   "regular_event": true,
-   "predicted": {
-    "final_wr_ms": 45277,
-    "gold_ms": 46635,
-    "gold_fast_ms": 46597,
-    "gold_slow_ms": 46646,
-    "final_wr_fast_ms": 45240,
-    "final_wr_slow_ms": 45288,
+    "final_wr_ms": 408617,
+    "gold_ms": 420875,
+    "gold_fast_ms": 420280,
+    "gold_slow_ms": 421358,
+    "final_wr_fast_ms": 408039,
+    "final_wr_slow_ms": 409086,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -138,19 +100,19 @@
    "car": "Nissan GT-R GT500 '99",
    "starts": "2026-12-17T18:00:00+11:00",
    "ends": "2026-12-31T17:59:59+11:00",
-   "days_elapsed": 6.6,
-   "days_left": 7.4,
-   "entrants": 111361,
+   "days_elapsed": 7.4,
+   "days_left": 6.6,
+   "entrants": 117456,
    "entrants_projection": {
-    "projected": 163234,
-    "low": 151862,
-    "high": 176399,
-    "events": 8
+    "projected": 158840,
+    "low": 151418,
+    "high": 171052,
+    "events": 9
    },
-   "wr_ms": 117878,
-   "wr_holder": "N2_ArieHaydar",
-   "gold_now_ms": 121414,
-   "top100_spread_pct": 0.725,
+   "wr_ms": 117833,
+   "wr_holder": "rinne2223",
+   "gold_now_ms": 121367,
+   "top100_spread_pct": 0.76,
    "strong_drivers_posted": [
     "MetalGear9493",
     "pirata666pirata"
@@ -158,12 +120,46 @@
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 117794,
-    "gold_ms": 121327,
-    "gold_fast_ms": 121139,
-    "gold_slow_ms": 121414,
-    "final_wr_fast_ms": 117611,
-    "final_wr_slow_ms": 117878,
+    "final_wr_ms": 117744,
+    "gold_ms": 121276,
+    "gold_fast_ms": 121069,
+    "gold_slow_ms": 121367,
+    "final_wr_fast_ms": 117543,
+    "final_wr_slow_ms": 117833,
+    "method": "history: time elapsed + top drivers + top-100 spread"
+   }
+  },
+  {
+   "event_id": 15557,
+   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15557/",
+   "track": "Circuit Gilles-Villeneuve",
+   "category": "unknown",
+   "car": "McLaren MP4-12C '10",
+   "starts": "2026-12-24T18:00:00+11:00",
+   "ends": "2027-01-07T17:59:59+11:00",
+   "days_elapsed": 0.4,
+   "days_left": 13.6,
+   "entrants": 16868,
+   "entrants_projection": {
+    "projected": 93258,
+    "low": 84290,
+    "high": 102842,
+    "events": 8
+   },
+   "wr_ms": 99169,
+   "wr_holder": "Yukkuri-__9",
+   "gold_now_ms": 102144,
+   "top100_spread_pct": 1.761,
+   "strong_drivers_posted": [],
+   "strong_drivers_total": 25,
+   "regular_event": true,
+   "predicted": {
+    "final_wr_ms": 98671,
+    "gold_ms": 101631,
+    "gold_fast_ms": 101416,
+    "gold_slow_ms": 101849,
+    "final_wr_fast_ms": 98463,
+    "final_wr_slow_ms": 98883,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -175,31 +171,31 @@
    "car": "Ferrari 499P '23",
    "starts": "2026-12-23T18:00:00+11:00",
    "ends": "2027-01-06T17:59:59+11:00",
-   "days_elapsed": 0.6,
-   "days_left": 13.4,
-   "entrants": 17517,
+   "days_elapsed": 1.4,
+   "days_left": 12.6,
+   "entrants": 38026,
    "entrants_projection": {
-    "projected": 95816,
-    "low": 87097,
-    "high": 108694,
-    "events": 7
+    "projected": 118405,
+    "low": 107187,
+    "high": 130215,
+    "events": 8
    },
    "wr_ms": 207078,
    "wr_holder": "N2_Simon74",
    "gold_now_ms": 213290,
-   "top100_spread_pct": 1.861,
+   "top100_spread_pct": 1.65,
    "strong_drivers_posted": [
     "NRG_Simon74"
    ],
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
-    "final_wr_ms": 206087,
-    "gold_ms": 212269,
-    "gold_fast_ms": 211820,
-    "gold_slow_ms": 212724,
-    "final_wr_fast_ms": 205651,
-    "final_wr_slow_ms": 206529,
+    "final_wr_ms": 206295,
+    "gold_ms": 212483,
+    "gold_fast_ms": 212068,
+    "gold_slow_ms": 212904,
+    "final_wr_fast_ms": 205892,
+    "final_wr_slow_ms": 206703,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
