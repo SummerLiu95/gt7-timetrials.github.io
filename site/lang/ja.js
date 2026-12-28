@@ -893,6 +893,28 @@ const I18N_JA = {
     "両方のラインに沿ったペダル",
   "<b>Past trials</b>: how earlier time trials finished.":
     "<b>過去のTT</b>: これまでのタイムトライアルの結果。",
+  "<b>New here?</b> See what you get after a drive, before you record anything.":
+    "<b>はじめての方へ</b> 記録を始める前に、走行後に見られる内容を確認できます。",
+  "Try it with a sample lap":
+    "サンプルラップで試す",
+  "Hide":
+    "非表示",
+  "← Back to the time trials":
+    "← タイムトライアルに戻る",
+  "A sample lap":
+    "サンプルラップ",
+  "Now see your own laps":
+    "次は自分のラップで",
+  "<span>Record them with the <a>Android app</a>, or with the free recorder for Windows and Mac.</span><span>Choose an event, tap Record on this phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span>":
+    "<span><a>Android アプリ</a>、または Windows・Mac 用の無料レコーダーで記録できます。</span><span>イベントを選び、「このスマホで記録」をタップして走りましょう。スマホと PlayStation は同じ Wi-Fi に接続してください。</span>",
+  "Choose a time trial":
+    "タイムトライアルを選ぶ",
+  "<b><a>A sample lap</a></b>: a ready-made comparison to look around, before you record your own.":
+    "<b><a>サンプルラップ</a></b>: 自分のラップを記録する前に見られる、用意済みの比較です。",
+  "A real time trial lap in the {car} at {track}, compared with {driver}'s, one of the fastest. Read it as if it were yours.":
+    "{track}を{car}で走った実際のタイムトライアルのラップを、トップクラスに速い{driver}のラップと比較しています。自分のラップだと思って見てみてください。",
+  "Could not load the sample lap.":
+    "サンプルラップを読み込めませんでした。",
 };
 (globalThis.I18N_TABLES ||= {}).ja = I18N_JA;
 if (typeof module !== "undefined") module.exports = I18N_JA;

@@ -894,6 +894,28 @@ const I18N_ES = {
     "Pedales a lo largo de las dos trazadas",
   "<b>Past trials</b>: how earlier time trials finished.":
     "<b>Contrarrelojes pasadas</b>: cómo terminaron las contrarrelojes anteriores.",
+  "<b>New here?</b> See what you get after a drive, before you record anything.":
+    "<b>¿Es tu primera vez?</b> Mira lo que obtienes después de conducir, antes de grabar nada.",
+  "Try it with a sample lap":
+    "Pruébalo con una vuelta de ejemplo",
+  "Hide":
+    "Ocultar",
+  "← Back to the time trials":
+    "← Volver a las contrarrelojes",
+  "A sample lap":
+    "Una vuelta de ejemplo",
+  "Now see your own laps":
+    "Ahora mira tus propias vueltas",
+  "<span>Record them with the <a>Android app</a>, or with the free recorder for Windows and Mac.</span><span>Choose an event, tap Record on this phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span>":
+    "<span>Grábalas con la <a>app de Android</a> o con el grabador gratuito para Windows y Mac.</span><span>Elige un evento, toca Grabar en este móvil y conduce. El móvil y la PlayStation tienen que estar en la misma red Wi-Fi.</span>",
+  "Choose a time trial":
+    "Elegir una contrarreloj",
+  "<b><a>A sample lap</a></b>: a ready-made comparison to look around, before you record your own.":
+    "<b><a>Una vuelta de ejemplo</a></b>: una comparación ya hecha para echar un vistazo antes de grabar la tuya.",
+  "A real time trial lap in the {car} at {track}, compared with {driver}'s, one of the fastest. Read it as if it were yours.":
+    "Una vuelta real de contrarreloj con el {car} en {track}, comparada con la de {driver}, una de las más rápidas. Léela como si fuera tuya.",
+  "Could not load the sample lap.":
+    "No se ha podido cargar la vuelta de ejemplo.",
 };
 (globalThis.I18N_TABLES ||= {}).es = I18N_ES;
 if (typeof module !== "undefined") module.exports = I18N_ES;

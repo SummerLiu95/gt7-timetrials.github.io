@@ -893,6 +893,28 @@ const I18N_FR = {
     "Pédales le long des deux trajectoires",
   "<b>Past trials</b>: how earlier time trials finished.":
     "<b>Historique</b> : les résultats des anciens contre-la-montre.",
+  "<b>New here?</b> See what you get after a drive, before you record anything.":
+    "<b>Première visite ?</b> Découvre ce que tu obtiens après avoir roulé, avant d'enregistrer quoi que ce soit.",
+  "Try it with a sample lap":
+    "Essaie avec un tour d'exemple",
+  "Hide":
+    "Masquer",
+  "← Back to the time trials":
+    "← Retour aux contre-la-montre",
+  "A sample lap":
+    "Un tour d'exemple",
+  "Now see your own laps":
+    "Maintenant, regarde tes propres tours",
+  "<span>Record them with the <a>Android app</a>, or with the free recorder for Windows and Mac.</span><span>Choose an event, tap Record on this phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span>":
+    "<span>Enregistre-les avec l'<a>appli Android</a> ou avec l'enregistreur gratuit pour Windows et Mac.</span><span>Choisis une épreuve, appuie sur Enregistrer sur ce téléphone et roule. Le téléphone et la PlayStation doivent être sur le même réseau Wi-Fi.</span>",
+  "Choose a time trial":
+    "Choisir un contre-la-montre",
+  "<b><a>A sample lap</a></b>: a ready-made comparison to look around, before you record your own.":
+    "<b><a>Un tour d'exemple</a></b> : une comparaison toute prête à explorer avant d'enregistrer la tienne.",
+  "A real time trial lap in the {car} at {track}, compared with {driver}'s, one of the fastest. Read it as if it were yours.":
+    "Un vrai tour de contre-la-montre en {car} sur {track}, comparé à celui de {driver}, l'un des plus rapides. Lis-le comme si c'était le tien.",
+  "Could not load the sample lap.":
+    "Impossible de charger le tour d'exemple.",
 };
 (globalThis.I18N_TABLES ||= {}).fr = I18N_FR;
 if (typeof module !== "undefined") module.exports = I18N_FR;

@@ -433,6 +433,43 @@ function standIn({ withCues, csv }) {
     await ctx.close();
   }
 
+  // 6. the sample lap: offered on the first tab, a whole comparison without recording, in the browser and in the first
+  // Play release; hidden by Hide, or by a first comparison of their own, and not counted towards the rating line
+  for (const app of [null, "first"]) {
+    const p = await page(app, true);
+    await p.goto(url + "#current");
+    const card = p.locator("#sample-card");
+    await card.locator('a[href="#sample"]').click();
+    const c = p.locator("#sample-result");
+    await c.locator(".coach-summary").waitFor();
+    assert.match(await c.locator(".coach-summary").innerText(), /Your lap 1:53\.057 vs 1:50\.133/, "the sample lap");
+    assert.match(await p.locator("#sample-about").innerText(), /ELANTRA N TC '24 at Circuit de Barcelona/);
+    assert.strictEqual(await c.locator(".guide, .rate-ask, .save-btn").count(), 0, "straight to the result");
+    const colours = await c.locator(".chip").evaluateAll(b => b.map(x => x.className.match(/good|warn|bad/)[0]));
+    assert.ok(colours.filter(x => x === "good").length > colours.length / 2 && !colours.includes("bad"), "mostly green, none red");
+    await c.locator(".see-why").click();
+    assert.ok(await c.locator(".detail-body .tips").count(), "a corner opens, with tips");
+    assert.strictEqual(await p.evaluate(() => localStorage.getItem("comparisons")), null, "not counted as a comparison");
+    const next = p.locator("#tab-sample > .sample-card");
+    assert.strictEqual(/tap Record on this phone/.test(await next.innerText()), !!app, "what to do next, for the app or the website");
+    await c.locator(".nav-btn.close").click();
+    await next.locator('a[href="#current"]').click();
+    await card.waitFor(); // back on the first tab: still offered after looking
+    if (app) await card.locator("#sample-hide").click();
+    else {
+      await p.locator("#current-list .coach").first().locator("input.lap-file").setInputFiles(s1File);
+      await p.locator("#current-list .coach-summary").waitFor();
+    }
+    assert.ok(await card.isHidden(), "gone");
+    await p.reload();
+    await p.locator("#current-list .coach").first().waitFor();
+    assert.ok(await card.isHidden(), "and stays gone");
+    await p.goto(url + "#sample"); // a direct link still works
+    await p.reload();
+    await c.locator(".coach-summary").waitFor();
+    await p.context().close();
+  }
+
   await browser.close();
   assert.deepStrictEqual(errors, [], "no script errors");
   console.log("ui tests passed");

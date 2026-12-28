@@ -893,6 +893,28 @@ const I18N_IT = {
     "Pedali lungo le due traiettorie",
   "<b>Past trials</b>: how earlier time trials finished.":
     "<b>Prove passate</b>: come sono finite le prove a tempo precedenti.",
+  "<b>New here?</b> See what you get after a drive, before you record anything.":
+    "<b>Prima volta qui?</b> Guarda cosa ottieni dopo aver guidato, prima di registrare qualsiasi cosa.",
+  "Try it with a sample lap":
+    "Prova con un giro di esempio",
+  "Hide":
+    "Nascondi",
+  "← Back to the time trials":
+    "← Torna alle prove a tempo",
+  "A sample lap":
+    "Un giro di esempio",
+  "Now see your own laps":
+    "Ora guarda i tuoi giri",
+  "<span>Record them with the <a>Android app</a>, or with the free recorder for Windows and Mac.</span><span>Choose an event, tap Record on this phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span>":
+    "<span>Registrali con l'<a>app Android</a> o con il registratore gratuito per Windows e Mac.</span><span>Scegli un evento, tocca Registra su questo telefono e guida. Il telefono e la PlayStation devono essere sulla stessa rete Wi-Fi.</span>",
+  "Choose a time trial":
+    "Scegli una prova a tempo",
+  "<b><a>A sample lap</a></b>: a ready-made comparison to look around, before you record your own.":
+    "<b><a>Un giro di esempio</a></b>: un confronto già pronto da esplorare, prima di registrare il tuo.",
+  "A real time trial lap in the {car} at {track}, compared with {driver}'s, one of the fastest. Read it as if it were yours.":
+    "Un vero giro di prova a tempo con la {car} a {track}, confrontato con quello di {driver}, uno dei più veloci. Leggilo come se fosse il tuo.",
+  "Could not load the sample lap.":
+    "Impossibile caricare il giro di esempio.",
 };
 (globalThis.I18N_TABLES ||= {}).it = I18N_IT;
 if (typeof module !== "undefined") module.exports = I18N_IT;

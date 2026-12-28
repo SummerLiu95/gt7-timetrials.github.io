@@ -893,6 +893,28 @@ const I18N_DE = {
     "Pedale entlang beider Linien",
   "<b>Past trials</b>: how earlier time trials finished.":
     "<b>Frühere Rennen</b>: wie frühere Zeitrennen ausgegangen sind.",
+  "<b>New here?</b> See what you get after a drive, before you record anything.":
+    "<b>Neu hier?</b> Sieh dir an, was du nach einer Fahrt bekommst, bevor du etwas aufnimmst.",
+  "Try it with a sample lap":
+    "Mit einer Beispielrunde ausprobieren",
+  "Hide":
+    "Ausblenden",
+  "← Back to the time trials":
+    "← Zurück zu den Zeitrennen",
+  "A sample lap":
+    "Eine Beispielrunde",
+  "Now see your own laps":
+    "Jetzt deine eigenen Runden",
+  "<span>Record them with the <a>Android app</a>, or with the free recorder for Windows and Mac.</span><span>Choose an event, tap Record on this phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span>":
+    "<span>Nimm sie mit der <a>Android-App</a> auf oder mit dem kostenlosen Recorder für Windows und Mac.</span><span>Wähle ein Event, tippe auf „Mit dem Handy aufnehmen“ und fahr los. Handy und PlayStation müssen im selben WLAN sein.</span>",
+  "Choose a time trial":
+    "Zeitrennen auswählen",
+  "<b><a>A sample lap</a></b>: a ready-made comparison to look around, before you record your own.":
+    "<b><a>Eine Beispielrunde</a></b>: ein fertiger Vergleich zum Umsehen, bevor du deine eigene Runde aufnimmst.",
+  "A real time trial lap in the {car} at {track}, compared with {driver}'s, one of the fastest. Read it as if it were yours.":
+    "Eine echte Zeitrennen-Runde im {car} auf {track}, verglichen mit der von {driver}, einer der schnellsten. Lies sie so, als wäre es deine.",
+  "Could not load the sample lap.":
+    "Die Beispielrunde konnte nicht geladen werden.",
 };
 (globalThis.I18N_TABLES ||= {}).de = I18N_DE;
 if (typeof module !== "undefined") module.exports = I18N_DE;

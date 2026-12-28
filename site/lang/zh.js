@@ -893,6 +893,28 @@ const I18N_ZH = {
     "两条走线上的踏板",
   "<b>Past trials</b>: how earlier time trials finished.":
     "<b>往期计时赛</b>：以往计时赛的最终结果。",
+  "<b>New here?</b> See what you get after a drive, before you record anything.":
+    "<b>第一次使用？</b>在记录之前，先看看跑完后能得到什么。",
+  "Try it with a sample lap":
+    "用示例圈试一试",
+  "Hide":
+    "隐藏",
+  "← Back to the time trials":
+    "← 返回计时赛",
+  "A sample lap":
+    "示例圈",
+  "Now see your own laps":
+    "现在看看你自己的圈",
+  "<span>Record them with the <a>Android app</a>, or with the free recorder for Windows and Mac.</span><span>Choose an event, tap Record on this phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span>":
+    "<span>用 <a>Android 应用</a>，或 Windows 和 Mac 版免费记录器来记录。</span><span>选择一个赛事，点击“用本机记录”，然后开始驾驶。手机和 PlayStation 需要连接同一个 Wi-Fi。</span>",
+  "Choose a time trial":
+    "选择计时赛",
+  "<b><a>A sample lap</a></b>: a ready-made comparison to look around, before you record your own.":
+    "<b><a>示例圈</a></b>：一份现成的对比，在记录自己的圈之前先看看。",
+  "A real time trial lap in the {car} at {track}, compared with {driver}'s, one of the fastest. Read it as if it were yours.":
+    "这是驾驶 {car} 在 {track} 跑出的一个真实计时赛圈，与最快的圈之一（{driver}）对比。把它当成你自己的圈来看。",
+  "Could not load the sample lap.":
+    "无法加载示例圈。",
 };
 (globalThis.I18N_TABLES ||= {}).zh = I18N_ZH;
 if (typeof module !== "undefined") module.exports = I18N_ZH;
