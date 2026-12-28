@@ -244,6 +244,9 @@ Super License tests: keep it simple, and only take on what one person can look a
 
 ## Done
 
+- **Try it with a sample lap** (#101, 29 December): a ready-made Barcelona comparison at the top of Time trials for new
+  users, on How to use and at `#sample`. The owner's aim is slowly rising daily users: the 28-day average was 4.25 on
+  25 December, with 66 monthly users and 136 installs. Look again about four weeks after this went live.
 - **GT7 Recorder** (#96, 7 December): the owner's own phone recorder app, not on Google Play, for recording
   replays to update the time trials, daily races, licenses and Circuit Experience (the `android-recorder` release).
 - **Super License S-10** (Spa, partly wet): medal times and a gold run, so all ten tests are in.
@@ -251,8 +254,7 @@ Super License tests: keep it simple, and only take on what one person can look a
   with See why); explanations (bars, colours, medal times) open on a first visit and folded after Got it; the corner
   panel shows three tips then More tips, the dots close-up first with the pedals along both lines folded, and the
   distances table folded. Still to consider from the same review: a simpler lap picker (fastest selected, ‹ ›, a
-  list on tap), fewer tabs (Past trials and Top drivers as Stats; How to use, About and Settings behind a menu), and
-  Try it with a sample lap (in Later).
+  list on tap), and fewer tabs (Past trials and Top drivers as Stats; How to use, About and Settings behind a menu).
 - **Asking for a Google Play rating** (#94): a paragraph on About, and in the app one line after a third comparison,
   gone for good once tapped.
 
@@ -323,8 +325,6 @@ Kept short; the details are in the pull requests and the git history.
 - **Skills that matter most for you** (owner, 6 November): built (see **Done**); how skills change over time is item 7
   in **Next up**. The laps are kept for it: reference laps in `data/archive/` here, the owner's recordings and top
   drivers' replays in the private `nghiepluu75-alt/gt7laps`.
-- **Try it with a sample lap**: a ready-made comparison for new users and Play's reviewers, before they set up
-  recording.
 - **Progress between sessions**: with recordings kept on the phone, what changed since last time ("gained 0.3 s in
   corner 3"). Would build on item 7's stored history.
 - **Automating the weekly recordings** (a separate project, later): today the owner downloads each new time trial's WR
