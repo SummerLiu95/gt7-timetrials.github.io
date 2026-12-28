@@ -155,6 +155,14 @@ class SiteTest(unittest.TestCase):
             fin = model.finished_events(store, store.events(), at)
             self.assertEqual(len(os.listdir(os.path.join(out, "events"))), len(fin))
 
+    def test_sample_lap_is_the_recorded_one(self):
+        """site/sample/barcelona.json (the sample lap on the website) is made from these two recordings."""
+        with open(os.path.join(os.path.dirname(__file__), "..", "site", "sample", "barcelona.json"), encoding="utf-8") as f:
+            s = json.load(f)
+        fixtures = os.path.dirname(TelemetryTest.REF)
+        for key, name in (("lap", "telemetry_lap.csv"), ("reference", "reference_barcelona.csv")):
+            self.assertEqual(s[key], telemetry.fastest_lap(telemetry.read_csv(os.path.join(fixtures, name))))
+
     def test_free_car_choice(self):
         """A flagged time trial: the reference is matched whatever its car, and the page knows."""
         with tempfile.TemporaryDirectory() as d:

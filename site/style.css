@@ -412,6 +412,12 @@ table.cw-legend tbody th { text-align: left; color: var(--text); white-space: no
 .cl-key-shift.me { border: 1.5px solid var(--text); color: var(--text); }
 .cl-key-shift.ref { border: 1.5px solid var(--line-ref); color: var(--line-ref); margin-right: 2px; }
 
+/* the sample lap: its offer on the first tab, and what to do next under it */
+.sample-card { margin: 16px 0; padding: 12px 16px; border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: 10px; background: var(--card); }
+.sample-card p, .sample-card h3 { margin: 0 0 4px; }
+#tab-sample > .sample-card { margin-top: 20px; }
+
 /* Super License tab */
 .license-intro { margin-top: 0; max-width: 760px; }
 .license-head { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; }

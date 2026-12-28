@@ -36,6 +36,7 @@ function route() {
   document.querySelectorAll("nav a").forEach(a => a.classList.toggle("active", a.dataset.tab === name));
   if (tab === "event") showEvent(id);
   else document.title = TITLE;
+  if (tab === "sample") showSample();
 }
 window.addEventListener("hashchange", route);
 route();
@@ -224,6 +225,7 @@ async function compareLap(e, file, out, save) {
     }
     out._corner = null; // a new recording: start from its worst corner
     counted();
+    sampleDone(); // they have their own laps now
     const across = Coach.acrossLaps(ref, choices.laps, tipWho(e)); // with 3+ clean laps
     const themesAll = Coach.themesAcross(ref, choices.laps); // with 2+ clean laps
     // the fastest lap that doesn't look like a cut corner, unless the player picks another one
@@ -239,6 +241,32 @@ async function compareLap(e, file, out, save) {
     out.innerHTML = `<p class="miss">${tr("Couldn't read that file. Is it a CSV saved by the recorder?")}</p>`;
   }
 }
+
+// --- a ready-made comparison (#sample), for seeing what the app does before recording: a real lap and its reference,
+// both in site/sample/. Offered on the first tab until it's hidden, or until the first comparison of their own. ---
+const SAMPLE_HIDDEN = "sample-hidden";
+function sampleDone() {
+  document.getElementById("sample-card").hidden = true;
+  try { localStorage.setItem(SAMPLE_HIDDEN, "1"); } catch (err) { /* offered again next time */ }
+}
+function showSample() {
+  window.scrollTo(0, 0);
+  const out = document.getElementById("sample-result");
+  if (out.childElementCount) return; // already shown (or loading)
+  out.innerHTML = `<p class="muted">${tr("Loading…")}</p>`;
+  fetch("sample/barcelona.json")
+    .then(r => (r.ok ? r.json() : Promise.reject()))
+    .then(s => {
+      const e = { sample: true, event_id: "sample", reference: { driver: s.driver, lap_ms: s.reference.lap_ms } };
+      document.getElementById("sample-about").innerHTML = tr(`A real time trial lap in the {car} at {track}, compared with
+        {driver}'s, one of the fastest. Read it as if it were yours.`, { car: gameName(s.car), track: gameName(s.track), driver: gameName(s.driver) });
+      renderComparison(out, Coach.analyse(s.reference, s.lap, tipWho(e)), e, false);
+    })
+    .catch(() => { out.innerHTML = ""; document.getElementById("sample-about").textContent = tr("Could not load the sample lap."); });
+}
+document.getElementById("sample-hide").addEventListener("click", sampleDone);
+try { document.getElementById("sample-card").hidden = !!localStorage.getItem(SAMPLE_HIDDEN); }
+catch (err) { document.getElementById("sample-card").hidden = false; }
 
 // --- recording on the phone, in the Android app: GT7App records GT7's telemetry like telemetry.py and reports
 // progress through window.GT7AppEvent ---
@@ -747,8 +775,7 @@ function renderComparison(out, res, e, otherCar, picker, save) {
       start before the car reaches the line), so the corners below add up to {total}.`, { s: Math.abs(res.gameGap - res.recordedGap).toFixed(2), total: Coach.fmtLost(res.recordedGap) })}</p>` : ""}
     ${headline(res)}
     ${themesLapBox(res, !picker?.themesAll)}
-    ${rateLine()}
-    ${guide()}
+    ${e.sample ? "" : rateLine() + guide()}
     ${acrossLaps(picker?.across)}
     ${guideSeen() ? "" : `<p class="hint tap-hint">${phone() ? tr("Tap a corner's number to see where you lose time, or anywhere on the track to zoom in.") : tr("Hover over or click a corner's number, or click anywhere on the track to zoom in.")}</p>`}
     <div class="coach-grid">

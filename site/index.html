@@ -32,7 +32,27 @@
 
 <main class="wrap">
   <section id="tab-current" class="tab">
+    <div id="sample-card" class="sample-card" hidden>
+      <p data-t><b>New here?</b> See what you get after a drive, before you record anything.</p>
+      <div class="coach-actions"><a data-t href="#sample" class="button-link primary">Try it with a sample lap</a>
+        <button data-t type="button" class="button-link" id="sample-hide">Hide</button></div>
+    </div>
     <div id="current-list"><p data-t class="muted">Loading…</p></div>
+  </section>
+
+  <section id="tab-sample" class="tab" hidden>
+    <a data-t href="#current" class="back">← Back to the time trials</a>
+    <h2 data-t class="section">A sample lap</h2>
+    <p class="muted license-intro" id="sample-about"></p>
+    <div class="coach-result" id="sample-result" aria-live="polite"></div>
+    <div class="sample-card">
+      <h3 data-t>Now see your own laps</h3>
+      <p data-t><span class="web-only">Record them with the <a href="https://play.google.com/store/apps/details?id=io.github.gt7timetrials">Android app</a>,
+        or with the free recorder for Windows and Mac.</span><span class="app-only" hidden>Choose an event, tap Record on this
+        phone, and drive. The phone and the PlayStation need to be on the same Wi-Fi.</span></p>
+      <div class="coach-actions"><a data-t href="#current" class="button-link primary">Choose a time trial</a>
+        <a data-t href="#howto" class="button-link">How to use</a></div>
+    </div>
   </section>
 
   <section id="tab-daily" class="tab" hidden>
@@ -102,6 +122,7 @@
   <section id="tab-howto" class="tab prose" hidden>
     <h2 data-t>What's here</h2>
     <ul>
+      <li data-t><b><a href="#sample">A sample lap</a></b>: a ready-made comparison to look around, before you record your own.</li>
       <li data-t><b>Time trials</b>: the time trials running now, with where the gold, silver and bronze times are likely to end up,
         and a reference lap (a top lap, named by its driver) to compare your laps with.</li>
       <li data-t><b>Daily races</b>: a fast lap for each of this week's daily races, to compare your laps with.</li>
