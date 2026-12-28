@@ -555,6 +555,66 @@
       "added": "2026-12-10",
       "was": "data/reference_laps/telemetry_20261210_225602.csv",
       "note": "The event ended on 24 December with L-Shooter_RB26's 0:45.248 as the final record."
+    },
+    {
+      "file": "daily/2026-12-21_A_sugo_holl01_1-44.213.csv",
+      "kind": "daily race",
+      "race": "A",
+      "track": "SUGO International Racing Course",
+      "car": "Toyota Prius Z Plug-in Hybrid '23",
+      "driver": "holl01",
+      "lap_ms": 104213,
+      "lap": "1:44.213",
+      "event_start": "2026-12-21",
+      "event_end": "2026-12-28",
+      "added": "2026-12-22",
+      "was": "data/daily/laps/A.csv",
+      "note": "Week of 21 December, race A (Toyota Prius Z Plug-in Hybrid '23). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "daily/2026-12-21_B_red-bull-ring_mmzzss_1-36.257.csv",
+      "kind": "daily race",
+      "race": "B",
+      "track": "Red Bull Ring",
+      "car": "Mazda Atenza Gr.4",
+      "driver": "mmzzss",
+      "lap_ms": 96257,
+      "lap": "1:36.257",
+      "event_start": "2026-12-21",
+      "event_end": "2026-12-28",
+      "added": "2026-12-22",
+      "was": "data/daily/laps/B.csv",
+      "note": "Week of 21 December, race B (Gr.4 cars, free choice). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "daily/2026-12-21_C_autumn-ring-west_A-Lee_2-20.482.csv",
+      "kind": "daily race",
+      "race": "C",
+      "track": "Autumn Ring - West",
+      "car": "HRC Prelude Gr.3",
+      "driver": "A. Lee",
+      "lap_ms": 140482,
+      "lap": "2:20.482",
+      "event_start": "2026-12-21",
+      "event_end": "2026-12-28",
+      "added": "2026-12-22",
+      "was": "data/daily/laps/C.csv",
+      "note": "Week of 21 December, race C (Gr.3 cars, free choice; second place, the leader's replay wasn't available). Recorded on the home laptop over Remote Control."
+    },
+    {
+      "file": "time_trials/15482_interlagos_IGTSH_Szotyi42x_1-30.875.csv",
+      "kind": "time trial",
+      "event_id": 15482,
+      "track": "Autódromo de Interlagos",
+      "car": "HRC Prelude Gr.3",
+      "driver": "IGTSH_Szotyi42x",
+      "lap_ms": 90875,
+      "lap": "1:30.875",
+      "event_start": "2026-12-11",
+      "event_end": "2026-12-28",
+      "added": "2026-12-12",
+      "was": "data/reference_laps/telemetry_20261212_221917.csv",
+      "note": "Second when recorded (the record's replay wasn't available). The event ended on 28 December with IOF_RACING17's 1:30.744 as the final record (BSCOMP_Aphe set the same time)."
     }
   ]
 }

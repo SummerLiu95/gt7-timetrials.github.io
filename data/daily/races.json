@@ -3,23 +3,23 @@
   "races": [
     {
       "id": "A",
-      "track": "SUGO International Racing Course",
-      "car": "Toyota Prius Z Plug-in Hybrid '23",
-      "driver": "holl01"
+      "track": "Mount Panorama Motor Racing Circuit",
+      "car": "Gr.4 cars",
+      "free_choice": true
     },
     {
       "id": "B",
-      "track": "Red Bull Ring",
-      "car": "Gr.4 cars",
+      "track": "WeatherTech Raceway Laguna Seca",
+      "car": "Gr.3 cars",
       "free_choice": true,
-      "driver": "mmzzss"
+      "driver": "G. Rosson"
     },
     {
       "id": "C",
-      "track": "Autumn Ring - West",
-      "car": "Gr.3 cars",
+      "track": "Dragon Trail - Seaside",
+      "car": "Gr.2 cars",
       "free_choice": true,
-      "driver": "A. Lee"
+      "driver": "Dhanesh W."
     }
   ]
 }
