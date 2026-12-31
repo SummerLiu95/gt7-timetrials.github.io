@@ -615,6 +615,36 @@
       "added": "2026-12-12",
       "was": "data/reference_laps/telemetry_20261212_221917.csv",
       "note": "Second when recorded (the record's replay wasn't available). The event ended on 28 December with IOF_RACING17's 1:30.744 as the final record (BSCOMP_Aphe set the same time)."
+    },
+    {
+      "file": "time_trials/15488_nordschleife_SZ_yuhki02_6-51.071.csv",
+      "kind": "time trial",
+      "event_id": 15488,
+      "track": "Nürburgring Nordschleife",
+      "car": "Porsche 911 GT3 RS (992) '22",
+      "driver": "SZ_yuhki02",
+      "lap_ms": 411071,
+      "lap": "6:51.071",
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-31",
+      "added": "2026-12-16",
+      "was": "data/reference_laps/telemetry_20261216_222249.csv",
+      "note": "The world record when recorded. The event ended on 31 December with Jackbalding25's 6:49.181 as the final record."
+    },
+    {
+      "file": "time_trials/15518_lago-maggiore_YT_Calster25_1-57.952.csv",
+      "kind": "time trial",
+      "event_id": 15518,
+      "track": "Autodrome Lago Maggiore - Full Course",
+      "car": "Nissan GT-R GT500 '99",
+      "driver": "YT_Calster25",
+      "lap_ms": 117952,
+      "lap": "1:57.952",
+      "event_start": "2026-12-17",
+      "event_end": "2026-12-31",
+      "added": "2026-12-17",
+      "was": "data/reference_laps/telemetry_20261217_215841.csv",
+      "note": "The world record when recorded. The event ended on 31 December with VQS_Benno's 1:57.689 as the final record."
     }
   ]
 }

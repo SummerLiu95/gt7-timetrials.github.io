@@ -1,0 +1,14 @@
+[
+ {
+  "date": "2026-12-31",
+  "day": 0.2,
+  "entrants": 14383,
+  "final_wr_ms": 119616,
+  "gold_fast_ms": 122943,
+  "gold_ms": 123204,
+  "gold_now_ms": 123671,
+  "gold_slow_ms": 123468,
+  "top100_spread_pct": 1.293,
+  "wr_ms": 120069
+ }
+]

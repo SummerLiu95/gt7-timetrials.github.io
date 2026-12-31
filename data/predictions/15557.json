@@ -73,14 +73,14 @@
  },
  {
   "date": "2026-12-31",
-  "day": 6.6,
-  "entrants": 93327,
-  "final_wr_ms": 98370,
-  "gold_fast_ms": 101164,
-  "gold_ms": 101321,
+  "day": 7.2,
+  "entrants": 98030,
+  "final_wr_ms": 98388,
+  "gold_fast_ms": 101167,
+  "gold_ms": 101339,
   "gold_now_ms": 101608,
-  "gold_slow_ms": 101458,
-  "top100_spread_pct": 1.594,
+  "gold_slow_ms": 101473,
+  "top100_spread_pct": 1.567,
   "wr_ms": 98649
  }
 ]

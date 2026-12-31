@@ -1,52 +1,14 @@
 {
- "generated_at": "2026-12-30T21:37:37.646282+00:00",
- "history_events": 212,
- "snapshot_events": 10,
+ "generated_at": "2026-12-31T12:13:59.232249+00:00",
+ "history_events": 213,
+ "snapshot_events": 11,
  "historical_entrants": {
-  "median": 162272,
-  "p10": 125830,
-  "p90": 195613,
-  "events": 212
+  "median": 162426,
+  "p10": 126123,
+  "p90": 195351,
+  "events": 213
  },
  "events": [
-  {
-   "event_id": 15518,
-   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15518/",
-   "track": "Autodrome Lago Maggiore - Full Course",
-   "category": "original",
-   "car": "Nissan GT-R GT500 '99",
-   "starts": "2026-12-17T18:00:00+11:00",
-   "ends": "2026-12-31T17:59:59+11:00",
-   "days_elapsed": 13.6,
-   "days_left": 0.4,
-   "entrants": 166156,
-   "entrants_projection": {
-    "projected": 167907,
-    "low": 167746,
-    "high": 168339,
-    "events": 10
-   },
-   "wr_ms": 117689,
-   "wr_holder": "VQS_Benno",
-   "gold_now_ms": 121219,
-   "top100_spread_pct": 0.76,
-   "strong_drivers_posted": [
-    "ART1212_",
-    "MetalGear9493",
-    "pirata666pirata"
-   ],
-   "strong_drivers_total": 25,
-   "regular_event": true,
-   "predicted": {
-    "final_wr_ms": 117650,
-    "gold_ms": 121179,
-    "gold_fast_ms": 121080,
-    "gold_slow_ms": 121219,
-    "final_wr_fast_ms": 117554,
-    "final_wr_slow_ms": 117689,
-    "method": "history: time elapsed + top drivers + top-100 spread"
-   }
-  },
   {
    "event_id": 15557,
    "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15557/",
@@ -55,29 +17,63 @@
    "car": "McLaren MP4-12C '10",
    "starts": "2026-12-24T18:00:00+11:00",
    "ends": "2027-01-07T17:59:59+11:00",
-   "days_elapsed": 6.6,
-   "days_left": 7.4,
-   "entrants": 93327,
+   "days_elapsed": 7.2,
+   "days_left": 6.8,
+   "entrants": 98030,
    "entrants_projection": {
-    "projected": 135348,
-    "low": 127973,
-    "high": 146682,
-    "events": 9
+    "projected": 134222,
+    "low": 126979,
+    "high": 142002,
+    "events": 10
    },
    "wr_ms": 98649,
    "wr_holder": "ALN_Patrik",
    "gold_now_ms": 101608,
-   "top100_spread_pct": 1.594,
+   "top100_spread_pct": 1.567,
    "strong_drivers_posted": [],
    "strong_drivers_total": 25,
    "regular_event": true,
    "predicted": {
-    "final_wr_ms": 98370,
-    "gold_ms": 101321,
-    "gold_fast_ms": 101164,
-    "gold_slow_ms": 101458,
-    "final_wr_fast_ms": 98218,
-    "final_wr_slow_ms": 98503,
+    "final_wr_ms": 98388,
+    "gold_ms": 101339,
+    "gold_fast_ms": 101167,
+    "gold_slow_ms": 101473,
+    "final_wr_fast_ms": 98221,
+    "final_wr_slow_ms": 98518,
+    "method": "history: time elapsed + top drivers + top-100 spread"
+   }
+  },
+  {
+   "event_id": 15558,
+   "leaderboard_url": "https://www.gran-turismo.com/gb/gt7/sportmode/event/15558/",
+   "track": "Autodromo Nazionale Monza",
+   "category": "circuit",
+   "car": "Lamborghini Huracán Gr.4",
+   "starts": "2026-12-31T18:00:00+11:00",
+   "ends": "2027-01-14T17:59:59+11:00",
+   "days_elapsed": 0.2,
+   "days_left": 13.8,
+   "entrants": 14383,
+   "entrants_projection": {
+    "projected": 78673,
+    "low": 72233,
+    "high": 86188,
+    "events": 9
+   },
+   "wr_ms": 120069,
+   "wr_holder": "YT_Calster25",
+   "gold_now_ms": 123671,
+   "top100_spread_pct": 1.293,
+   "strong_drivers_posted": [],
+   "strong_drivers_total": 25,
+   "regular_event": true,
+   "predicted": {
+    "final_wr_ms": 119616,
+    "gold_ms": 123204,
+    "gold_fast_ms": 122943,
+    "gold_slow_ms": 123468,
+    "final_wr_fast_ms": 119363,
+    "final_wr_slow_ms": 119872,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   },
@@ -89,19 +85,19 @@
    "car": "Ferrari 499P '23",
    "starts": "2026-12-23T18:00:00+11:00",
    "ends": "2027-01-06T17:59:59+11:00",
-   "days_elapsed": 7.6,
-   "days_left": 6.4,
-   "entrants": 129854,
+   "days_elapsed": 8.2,
+   "days_left": 5.8,
+   "entrants": 134997,
    "entrants_projection": {
-    "projected": 175607,
-    "low": 167401,
-    "high": 189107,
-    "events": 9
+    "projected": 174625,
+    "low": 166417,
+    "high": 183810,
+    "events": 10
    },
    "wr_ms": 206645,
    "wr_holder": "Ma_Xo_07",
    "gold_now_ms": 212844,
-   "top100_spread_pct": 1.186,
+   "top100_spread_pct": 1.164,
    "strong_drivers_posted": [
     "HeAvN_-",
     "NRG_Simon74"
@@ -109,12 +105,12 @@
    "strong_drivers_total": 25,
    "regular_event": false,
    "predicted": {
-    "final_wr_ms": 206347,
-    "gold_ms": 212537,
-    "gold_fast_ms": 212175,
-    "gold_slow_ms": 212818,
-    "final_wr_fast_ms": 205996,
-    "final_wr_slow_ms": 206620,
+    "final_wr_ms": 206378,
+    "gold_ms": 212569,
+    "gold_fast_ms": 212270,
+    "gold_slow_ms": 212814,
+    "final_wr_fast_ms": 206088,
+    "final_wr_slow_ms": 206616,
     "method": "history: time elapsed + top drivers + top-100 spread"
    }
   }
