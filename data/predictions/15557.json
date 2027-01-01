@@ -94,5 +94,17 @@
   "gold_slow_ms": 101359,
   "top100_spread_pct": 1.63,
   "wr_ms": 98548
+ },
+ {
+  "date": "2027-01-02",
+  "day": 8.6,
+  "entrants": 108591,
+  "final_wr_ms": 98327,
+  "gold_fast_ms": 101134,
+  "gold_ms": 101276,
+  "gold_now_ms": 101504,
+  "gold_slow_ms": 101394,
+  "top100_spread_pct": 1.563,
+  "wr_ms": 98548
  }
 ]
